@@ -1,9 +1,9 @@
-## Vad ändras?
+## What changes?
 
-<!-- Beskriv ändringen kort och varför den behövs. -->
+<!-- Briefly describe the change and why it is needed. -->
 
-## Kontroller
+## Checks
 
-- [ ] Relevanta kontroller eller tester har körts.
-- [ ] Dokumentation har uppdaterats vid behov.
-- [ ] Ändringen innehåller inga hemligheter.
+- [ ] Relevant checks or tests have been run.
+- [ ] Documentation has been updated where needed.
+- [ ] The change contains no secrets.
