@@ -1,0 +1,21 @@
+name: Buggrapport
+description: Rapportera ett återskapbart fel
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Vad hände?
+      description: Beskriv felet och vad du förväntade dig.
+      placeholder: Kort och konkret, utan hemligheter.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steg för att återskapa
+      description: Lista de minsta steg som behövs, inklusive relevant miljö.
+      placeholder: "1. ...\n2. ...\n3. ..."
+    validations:
+      required: true
