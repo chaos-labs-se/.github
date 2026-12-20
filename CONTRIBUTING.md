@@ -1,43 +1,44 @@
-# Bidra
+# Contributing
 
-Dessa arbetsregler gäller teamet, inklusive owners och agenter. Vi ändrar
-aldrig `main` direkt, inte heller dessa regler.
+These working rules apply to the team, including owners and agents. We never
+change `main` directly, nor these rules themselves.
 
-## Arbetssätt
+## How we work
 
-1. Skapa en branch från senaste `main` och gör en liten, fokuserad ändring.
-2. Kör relevanta kontroller och öppna en pull request mot `main`.
-3. Beskriv syftet, ändringen och vad som har verifierats. Åtgärda kommentarer
-   och misslyckade kontroller.
-4. Vänta på obligatoriska checks, till exempel sajtens `site-check`.
-5. Merga med squash. GitHub raderar sedan branchen automatiskt.
+1. Create a branch from the latest `main` and make a small, focused change.
+2. Run the relevant checks and open a pull request against `main`.
+3. Describe the purpose, the change and what has been verified. Address review
+   comments and failing checks.
+4. Wait for required checks, for example the site's `site-check`.
+5. Merge with squash. GitHub then deletes the branch automatically.
 
-Reviews och ifrågasättanden är välkomna. Publika repos kräver tekniskt en PR
-för `main`, även för admins, men just nu krävs 0 godkännanden. Det är alltså
-inte en genomförd review eller kvalitetsgaranti. Kravet kan höjas senare när
-teamets arbetssätt motiverar det.
+Reviews and questioning are welcome. Public repos technically require a PR for
+`main`, even for admins, but currently 0 approvals are required. It is therefore
+not a completed review or a quality guarantee. The requirement may be raised
+later when the team's way of working justifies it.
 
-## Commits, PR:er och säkerhet
+## Commits, PRs and security
 
-- Skriv tydliga commits och PR-texter med syfte och relevanta kontroller.
-- Lägg aldrig hemligheter, känsliga data eller personuppgifter i kod, commits,
-  issues, PR:er, loggar eller actions.
-- Människan granskar resultatet och står som författare. AI-attribution hör
-  inte hemma i commits, PR:er eller kodkommentarer.
-- Endast GitHub-ägda actions är tillåtna. Håll actions-behörigheter minsta
-  möjliga och lämna tredjepartsactions utanför våra workflows.
-- Rapportera buggar med issue-formuläret, utan hemligheter eller känsliga data.
+- Write clear commits and PR texts with purpose and relevant checks.
+- Never put secrets, sensitive data or personal data in code, commits, issues,
+  PRs, logs or actions.
+- A human reviews the result and is listed as the author. AI attribution does
+  not belong in commits, PRs or code comments.
+- Only GitHub-owned actions are allowed. Keep actions permissions as minimal as
+  possible and leave third-party actions out of our workflows.
+- Report bugs with the issue form, without secrets or sensitive data.
 
-## Tekniskt skydd och arbetsregel
+## Technical protection and working rule
 
-Publika repos har tekniskt main-skydd med PR, linear history och inga
-bypassundantag. Squash är den enda merge-metoden. I privata repos gäller samma
-PR-flöde som arbetsregel, eftersom GitHub Free inte kan upprätthålla
-motsvarande skydd tekniskt där. En inställning får aldrig beskrivas som
-aktivare än den är.
+Public repos have technical main protection with PR, linear history and no
+bypass exceptions. Squash is the only merge method. In private repos the same
+PR flow applies as a working rule, since GitHub Free cannot enforce equivalent
+protection technically there. A setting must never be described as stronger
+than it is.
 
-## Ändra reglerna
+## Changing the rules
 
-Föreslå ändringar av dessa regler i en egen PR mot detta repo. Förklara varför
-ändringen behövs och hur den påverkar arbetssättet. Om en teknisk inställning
-ändras, uppdatera dokumentationen så att den beskriver det faktiska läget.
+Propose changes to these rules in a separate PR against this repo. Explain why
+the change is needed and how it affects the way of working. If a technical
+setting is changed, update the documentation so that it describes the actual
+state.

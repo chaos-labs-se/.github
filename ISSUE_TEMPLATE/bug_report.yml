@@ -1,21 +1,21 @@
-name: Buggrapport
-description: Rapportera ett återskapbart fel
+name: Bug report
+description: Report a reproducible error
 title: "[Bug]: "
 labels: [bug]
 body:
   - type: textarea
     id: description
     attributes:
-      label: Vad hände?
-      description: Beskriv felet och vad du förväntade dig.
-      placeholder: Kort och konkret, utan hemligheter.
+      label: What happened?
+      description: Describe the error and what you expected.
+      placeholder: Short and concrete, without secrets.
     validations:
       required: true
   - type: textarea
     id: reproduction
     attributes:
-      label: Steg för att återskapa
-      description: Lista de minsta steg som behövs, inklusive relevant miljö.
+      label: Steps to reproduce
+      description: List the minimal steps needed, including relevant environment.
       placeholder: "1. ...\n2. ...\n3. ..."
     validations:
       required: true
