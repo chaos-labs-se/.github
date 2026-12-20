@@ -3,7 +3,7 @@
 ### Build through the chaos.
 
 An independent engineering lab in Stockholm. We build open tools, useful
-infrastructure and experiments that survive outside a slide deck.
+infrastructure and experiments.
 
 **[Visit the lab](https://chaos-labs-se.github.io)** · **[Explore the repositories](https://github.com/orgs/chaos-labs-se/repositories)**
 
@@ -12,7 +12,7 @@ infrastructure and experiments that survive outside a slide deck.
 ## Now
 
 Exploring controlled AI workflows: model choice, clear guardrails and European
-inference. Small tests first. Useful systems second.
+inference. 
 
 ## How we build
 
